@@ -454,9 +454,8 @@ class TlpPanelWindow(Adw.ApplicationWindow):
             self._cpu_scale,
             _(
                 "Caps how fast the processor may run. The system mode sets it: "
-                "battery saving picks the lowest step, full performance the "
-                "highest, and automatic uses the lowest on battery and the "
-                "highest on AC. Move the slider to override the limit for the "
+                "battery saving picks the lowest step, while full performance and "
+                "automatic leave it at the highest. Move the slider to override the limit for the "
                 "power source in use; the next mode change resets it. A lower "
                 "cap means less heat and a quieter fan, but work that takes "
                 "twice as long can end up costing more energy, not less."

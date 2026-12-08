@@ -123,7 +123,7 @@ settings survive a reboot.
 |---|---|
 | **System mode** | Automatic follows the cable. Battery saving and Full performance pin one profile — and apply the three settings below as a preset. |
 | **Charge limit** | Stop charging at a chosen percentage, written to the battery firmware. Plus a one-off *charge to 100%* for the day before a trip. |
-| **CPU speed limit** | How fast the processor may run, in the steps it actually offers. Automatic caps it on battery and lifts the cap on AC; the slider overrides the source in use. |
+| **CPU speed limit** | How fast the processor may run, in the steps it actually offers. Battery saving caps it at the lowest step; Automatic and Full performance leave it at the highest. The slider overrides the source in use. |
 | **Wi-Fi power saving** | Let the radio sleep on battery only, always, or never. |
 | **Sleep idle devices** | Whether idle PCI devices may power down. Your per-device exemptions are left alone. |
 | **Adaptive backlight** | AMD panel power saving, separately for AC and battery. |

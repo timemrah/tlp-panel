@@ -247,8 +247,11 @@ cmd_apply_preset() {
             put_key WIFI_PWR_ON_BAT on
             put_key RUNTIME_PM_ON_AC on
             put_key RUNTIME_PM_ON_BAT auto
+            # No cap on battery: schedutil already idles the cores, and a cap
+            # below the top step also locks out boost, which made the laptop
+            # feel sluggish on battery for little energy gained.
             cpu_ac="$cpu_hi"
-            cpu_bat="$cpu_lo"
+            cpu_bat="$cpu_hi"
             tlp_verb=start
             ;;
         bat)

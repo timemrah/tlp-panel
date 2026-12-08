@@ -1,3 +1,14 @@
+tlp-panel (0.5.1) unstable; urgency=medium
+
+  * Automatic mode no longer caps the processor at its lowest step on
+    battery. A cap below the top step also locks out boost, so the laptop
+    felt markedly slower unplugged (measured 64% longer single-core, 33%
+    longer multi-core on a Ryzen 7 3700U) for little energy saved; the
+    schedutil governor already idles the cores. Battery saving keeps the
+    lowest step.
+
+ -- Mehmet Emrah Tuncel <eylulsibelemrah@gmail.com>  Tue, 08 Dec 2026 23:31:35 +0300
+
 tlp-panel (0.5.0) unstable; urgency=medium
 
   * The panel now notices when /etc/tlp.conf sets a key it manages. TLP reads

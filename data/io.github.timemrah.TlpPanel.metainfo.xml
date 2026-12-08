@@ -119,6 +119,15 @@
   </requires>
 
   <releases>
+    <release version="0.5.1" date="2026-12-08">
+      <description>
+        <p>
+          Automatic mode no longer caps the processor at its lowest speed on
+          battery. That cap also ruled out boost and made the laptop feel slow
+          when unplugged; Battery saving still applies it.
+        </p>
+      </description>
+    </release>
     <release version="0.5.0" date="2026-08-16">
       <description>
         <p>
